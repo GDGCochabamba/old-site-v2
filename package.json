@@ -28,7 +28,7 @@
     "@angular/router": "~8.2.11",
     "@fortawesome/fontawesome-free": "^5.10.1",
     "angulartics2": "^8.1.0",
-    "firebase": "^7.2.1",
+    "firebase": "^13.5.0",
     "materialize-css": "^1.0.0-rc.2",
     "rxjs": "~6.4.0",
     "tslib": "^1.10.0",
